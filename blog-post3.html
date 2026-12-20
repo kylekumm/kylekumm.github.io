@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brutalist CSS: no frameworks, no build step – Kyle Kumm</title>
+  <meta name="description" content="Kyle Kumm explains the brutalist design system behind this site.">
+  <meta name="theme-color" content="#f7f3ea">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Kyle Kumm home">KK/</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="about.html">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="blog.html">Blog →</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="case-study">
+    <div class="container case-grid">
+      <article class="case-main">
+        <h1>Brutalist CSS: no frameworks, no build step</h1>
+        <time datetime="2025-06-15">15 Jun 2025</time>
+
+        <p>Why I stripped every dependency from this site and how the design system works.</p>
+
+        <h2>Motivation</h2>
+        <p>Zero build tooling means instant reloads, trivial deployment, and a codebase that's easy to audit.</p>
+
+        <h2>Core ideas</h2>
+        <ul>
+          <li>CSS custom properties for a tiny design token system.</li>
+          <li>Hard borders, hard shadows, no border‑radius.</li>
+          <li>Single CSS file, single vanilla JS file.</li>
+        </ul>
+
+        <h2>Take‑aways</h2>
+        <ul>
+          <li>Fewer dependencies = fewer version‑conflict nightmares.</li>
+          <li>Works out‑of‑the‑box on GitHub Pages.</li>
+          <li>Design system is easy to tweak globally.</li>
+        </ul>
+      </article>
+
+      <aside class="case-sidebar">
+        <div class="sidebar-card">
+          <h3>Stack</h3>
+          <ul>
+            <li>HTML</li><li>CSS</li><li>Vanilla JS</li>
+          </ul>
+          <p><a href="blog.html">← Back to blog</a></p>
+        </div>
+      </aside>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© 2026 Kyle Kumm</span>
+    <div class="footer-links">
+      <a href="https://github.com/kylekumm" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/kyle-kumm/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
